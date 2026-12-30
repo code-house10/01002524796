@@ -131,17 +131,10 @@ body{font-size:16.500px}.top{height:64px;padding-inline:16px;gap:10px}.wrap,.quo
 .reads .lead figure{height:clamp(240px,31vw,410px);margin-bottom:18px}.reads .lead h3{font-size:clamp(25px,2.500vw,33px);font-weight:700}
 .reads .list{display:flex;flex-direction:column;justify-content:space-between;gap:20px}.reads .list a{display:grid;grid-template-columns:148px 1fr;gap:18px;align-items:center}.reads .list figure{height:104px}.reads .list h3{font-size:20px}
 
-/* التقييمات العائمة */
-.rf{position:fixed;z-index:25;right:20px;bottom:20px;width:min(390px,100vw - 24px);display:grid;grid-template-columns:104px 1fr;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 16px 40px -10px #23282d80;transform:translateX(calc(100% + 40px));visibility:hidden;transition:transform .6s var(--go),visibility .6s}
-.rf.show{transform:none;visibility:visible}
-.rf-map{position:relative;min-height:128px;overflow:hidden;background:#e6e8ea}.rf-map>svg:first-child{position:absolute;inset:0;width:100%;height:100%}
+/* دبوس خريطة المنطقة */
 .rf-pin{position:absolute;left:50%;top:58%;width:28px;height:37px;margin:-37px 0 0 -14px;filter:drop-shadow(0 3px 2px #0005)}.rf-ring{position:absolute;left:50%;top:58%;width:44px;height:44px;margin:-22px;border-radius:50%;background:#c4161c;opacity:.22}
-.show .rf-pin{animation:drop .6s .35s var(--go) backwards}.show .rf-ring{animation:ring 1.800s 1s infinite}@keyframes drop{from{transform:translateY(-70px);opacity:0}}@keyframes ring{from{transform:scale(.2);opacity:.5}to{transform:scale(1.4);opacity:0}}
-.rf-b{padding:12px 16px 12px 14px;line-height:1.55}.rf-n{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;padding-left:34px}.rf-n b{font:600 18px/1.5 Changa,Tahoma,sans-serif}.rf-n span{font-size:14px;color:var(--soft)}
-.rf-s{display:flex;align-items:center;gap:8px;font-size:19px;line-height:1.35}.rf-s span{position:relative;color:#d5d9dc;white-space:nowrap}.rf-s i{position:absolute;inset:0 0 0 auto;overflow:hidden;font-style:normal;color:#e59a00}.rf-s b{font:600 15px/1 Changa,Tahoma,sans-serif}.rf-t{font-size:15.500px}
-.rf button{position:absolute;left:0;top:0;width:44px;height:44px;border:0;background:none;font-size:24px;line-height:1;color:var(--soft);cursor:pointer}
-@media(max-width:860px){.reads .grid{grid-template-columns:1fr}.reads .list a{grid-template-columns:112px 1fr;gap:14px}.reads .list figure{height:88px}.reads .list h3{font-size:18px}.reads .list p{display:none}
-.rf{right:12px;bottom:calc(80px + env(safe-area-inset-bottom));grid-template-columns:92px 1fr}}
+@keyframes ring{from{transform:scale(.2);opacity:.5}to{transform:scale(1.4);opacity:0}}
+@media(max-width:860px){.reads .grid{grid-template-columns:1fr}.reads .list a{grid-template-columns:112px 1fr;gap:14px}.reads .list figure{height:88px}.reads .list h3{font-size:18px}.reads .list p{display:none}}
 
 h1 span{display:block;font-size:.62em;font-weight:600;line-height:1.45;margin-top:6px}
 @media(max-width:860px){.local,.art{grid-template-columns:1fr}.local figure{height:62vw}.art aside{position:static}.links{grid-template-columns:1fr 1fr}}
